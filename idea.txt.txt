@@ -1,0 +1,32 @@
+[4/6, 3:25 PM] Vishal Kuvalekar: I have an idea for building app, if simple or use gemini
+[4/6, 3:25 PM] Vishal Kuvalekar: Idea is simple and not sure if useful
+[4/6, 3:48 PM] Sagar Padhye: Tell me
+[4/6, 3:49 PM] Vishal Kuvalekar: Diary
+[4/6, 3:50 PM] Vishal Kuvalekar: Means food che photos Ani fit screenshot and other details like reading and all
+[4/6, 3:50 PM] Vishal Kuvalekar: Uthalas kadhi zoplas kadhi
+[4/6, 3:50 PM] Vishal Kuvalekar: Meditation kela ka
+[4/6, 3:50 PM] Vishal Kuvalekar: U can enter data or add screenshot
+[4/6, 3:50 PM] Vishal Kuvalekar: And on click of generate summary or diary
+[4/6, 3:50 PM] Sagar Padhye: Sure, and things can go in private GitHub report as markdown files with right links
+[4/6, 3:50 PM] Vishal Kuvalekar: It will send everything to gemini
+[4/6, 3:51 PM] Vishal Kuvalekar: And generate summary
+[4/6, 3:51 PM] Vishal Kuvalekar: Like macros, protient and all
+[4/6, 3:51 PM] Vishal Kuvalekar: Reading habit
+[4/6, 3:51 PM] Vishal Kuvalekar: And all could be tracked
+[4/6, 3:51 PM] Vishal Kuvalekar: Also monthly report and alerts could be handled
+[4/6, 3:51 PM] Sagar Padhye: This is habitica
+[4/6, 3:52 PM] Sagar Padhye: Basically check off your habits here
+[4/6, 3:53 PM] Vishal Kuvalekar: Han something similar plus healthify add kela yat
+[4/6, 3:53 PM] Sagar Padhye: But you seem to doze off it, it only gives a notification every day that check off what you did
+[4/6, 3:53 PM] Sagar Padhye: I am thinking it needs a better integration with other systems
+[4/6, 3:54 PM] Sagar Padhye: If you happen to have integrated with a smart speaker, it should just remind you like a human
+[4/6, 3:54 PM] Sagar Padhye: But let's start small
+[4/6, 3:55 PM] Sagar Padhye: Gemini asks you how was your day plus a few questions, it makes an entry in your Google drive or GitHub repo
+[4/6, 3:55 PM] Vishal Kuvalekar: I want serverless as it reduces cost
+[4/6, 3:55 PM] Vishal Kuvalekar: Ho ka mala nahi karat
+[4/6, 3:55 PM] Vishal Kuvalekar: Mag yachi garaj nasel tar gemini use kela tari chalnare
+[4/6, 3:56 PM] Sagar Padhye: That's not what meant, we *should* configure it to do this
+[4/6, 3:56 PM] Vishal Kuvalekar: Oh ok
+[4/6, 3:56 PM] Vishal Kuvalekar: Bhari
+
+@867051314767696 summarize this conversation as a app idea in all details
